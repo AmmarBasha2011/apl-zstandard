@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة zstandard للغة APL
 
 ضغط zstd. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zstandard`.
